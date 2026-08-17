@@ -1,0 +1,46 @@
+NOTE: Option OBS changed to 100.
+NOTE: PROC FCMP outlib=work.funcs.dates
+
+NOTE: Function dobage stored to work.funcs.dates.
+NOTE: Option CMPLIB changed to WORK.FUNCS.
+NOTE: PROC FORMAT library=WORK
+
+NOTE: FORMAT agefmt defined (8 ranges).
+NOTE: DATA households_detail
+
+NOTE: Processing inline DATALINES (3 lines)
+
+NOTE: Read 3 rows from DATALINES.
+NOTE: Wrote households_detail (3 rows, 5 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA bookings
+
+NOTE: Processing inline DATALINES (3 lines)
+
+NOTE: Read 3 rows from DATALINES.
+NOTE: Wrote bookings (3 rows, 3 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SQL 
+
+NOTE: Table bookings_joined created.
+NOTE: PROC SQL statement used.
+NOTE: DATA bookings_joined
+
+
+NOTE: Read 3 rows from bookings_joined.
+NOTE: Wrote bookings_joined (3 rows, 6 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SQL 
+
+NOTE: Table bookings_multi created.
+NOTE: PROC SQL statement used.
+NOTE: Option TITLE changed to Primary householders with multiple bookings, age-banded (2.3.2.2).
+NOTE: PROC PRINT data=bookings_multi
+
+NOTE: PROC PRINT completed: 2 observations printed, 4 variables

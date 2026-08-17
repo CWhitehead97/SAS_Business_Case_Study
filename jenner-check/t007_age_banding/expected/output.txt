@@ -1,0 +1,14 @@
+
+               The FCMP Procedure
+
+  Output Library: work.funcs.dates
+  User-defined Function: dobage
+
+                           Primary householders with multiple bookings, age-banded (2.3.2.2)
+
+
+Customer ID  family_name  Frequency    Age
+-----------  -----------  ---------  -----
+        981  Swinburn             2  55-64
+        981  Swinburn             2  55-64
+

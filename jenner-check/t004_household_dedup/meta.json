@@ -1,0 +1,7 @@
+{
+  "bundle": "t004_household_dedup",
+  "source_file": "SAS/Programs/2.1-DataManagement_Households.sas",
+  "source_blob_sha": "43ee22a002af74f1512177878d3a959915520203",
+  "source_commit": "864f93aa06d420a6364b7dcc5bbdd428b79fe0d3",
+  "notes": "Sections 2.1.2 (household grouping via first.address_1 BY-group counter) and 2.1.3 (primary-householder flag via first.household_id) copied unmodified, against 7 mock rows including one two-person household sharing a postcode+address, shaped after real co-habitants in SAS/Data/Inputs/Households.csv. The shared bool. format is defined locally instead of via proc format lib=shared."
+}

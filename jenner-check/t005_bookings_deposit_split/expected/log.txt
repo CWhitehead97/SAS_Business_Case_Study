@@ -1,0 +1,64 @@
+NOTE: Option OBS changed to 100.
+NOTE: DATA destinations
+
+NOTE: Processing inline DATALINES (4 lines)
+
+NOTE: Read 4 rows from DATALINES.
+NOTE: Wrote destinations (4 rows, 2 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA bookings
+
+NOTE: Processing inline DATALINES (4 lines)
+
+NOTE: Read 4 rows from DATALINES.
+NOTE: Wrote bookings (4 rows, 8 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA destinations_fmt
+
+
+NOTE: Read 4 rows from destinations.
+NOTE: Wrote destinations_fmt (4 rows, 4 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC FORMAT library=WORK
+
+NOTE: CNTLIN: Loaded 4 format entries from destinations_fmt
+NOTE: DATA bookings
+
+
+NOTE: Read 4 rows from bookings.
+NOTE: Wrote bookings (4 rows, 8 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC PRINT data=bookings
+
+NOTE: PROC PRINT completed: 4 observations printed, 8 variables
+NOTE: PROC SQL 
+
+NOTE: Table bookings_priced created.
+NOTE: PROC SQL statement used.
+NOTE: DATA bookings_deposit bookings_balance
+
+NOTE: Multi-output DATA step splits stream into: bookings_deposit bookings_balance
+
+NOTE: Read 4 rows from bookings_priced.
+NOTE: Wrote bookings_deposit (2 rows, 10 columns).
+NOTE: Wrote bookings_balance (2 rows, 10 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: Option TITLE changed to Bookings:.
+NOTE: Option TITLE2 changed to Deposit (booked over 6 weeks before start).
+NOTE: PROC PRINT data=bookings_deposit
+
+NOTE: PROC PRINT completed: 2 observations printed, 10 variables
+NOTE: Option TITLE2 changed to Balance (booked 6 or fewer weeks before start).
+NOTE: PROC PRINT data=bookings_balance
+
+NOTE: PROC PRINT completed: 2 observations printed, 10 variables

@@ -1,0 +1,14 @@
+{
+  "_captured_at": "2026-08-17T08:00:00Z",
+  "_captured_run_id": "r_7dc34bf03d1b44fe859f4191b5b8654a",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Function dobage stored to work.funcs.dates.",
+    "NOTE: Function greeting stored to work.funcs.strings.",
+    "NOTE: Wrote greetings_demo (5 rows, 7 columns).",
+    "NOTE: PROC PRINT completed: 5 observations printed, 5 variables"
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

@@ -1,0 +1,7 @@
+{
+  "bundle": "t003_macro_print",
+  "source_file": "SAS/Macros/print.sas",
+  "source_blob_sha": "2fd6a5615ae104280378587d5be56a7ef7642752",
+  "source_commit": "864f93aa06d420a6364b7dcc5bbdd428b79fe0d3",
+  "notes": "The repo's %print reporting wrapper, called unmodified, against a mock bookings_deposit table shaped like marts.bookings_deposit from 2.2-DataManagement_Bookings.sas. Exercises the var= passthrough, the noobs=true branch (as used by every real call site), and the macro's own validation guard (an invalid noobs value deliberately emits its %put ERROR: line without halting the run)."
+}

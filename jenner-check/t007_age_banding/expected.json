@@ -1,0 +1,15 @@
+{
+  "_captured_at": "2026-08-17T08:45:00Z",
+  "_captured_run_id": "r_72f52bf66eac44e6b4dd1b9fea00cb71",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Function dobage stored to work.funcs.dates.",
+    "NOTE: FORMAT agefmt defined (8 ranges).",
+    "NOTE: Table bookings_joined created.",
+    "NOTE: Table bookings_multi created.",
+    "NOTE: PROC PRINT completed: 2 observations printed, 4 variables"
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

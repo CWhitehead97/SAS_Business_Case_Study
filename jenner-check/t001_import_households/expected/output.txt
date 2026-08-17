@@ -1,0 +1,50 @@
+                                               Metadata of Created Table:
+                                                       Households
+
+
+PROC CONTENTS
+-------------------------------------------------------------------------------
+
+Data Set Name: households
+Observations:  8
+Variables:     17
+
+Variables (in alphabetical order):
+
+  #  Variable            Type    Len  Format  Label
+---  ------------------  ----  -----  ------  ----------------------------
+  1  address_1           Char     51          Address1
+  2  address_2           Char     43          Address2
+  3  address_3           Char     42          Address3
+  4  address_4           Char     16          Address4
+  5  contact_date         Num      8  DATE9.  Date Customer last contacted
+  6  contact_preference  Char     18          Customer Contact Preference
+  7  customer_id          Num      8          Customer Identification
+  8  customer_startdate   Num      8  DATE9.  Customer Enrolment Date
+  9  dob                  Num      8  DATE9.  Date of Birth
+ 10  email1              Char     45          Email Address
+ 11  family_name         Char     17          Family Name
+ 12  forename            Char     11          Forename
+ 13  gender              Char      6          Gender
+ 14  interests           Char      9          Customer Interests
+ 15  loyalty_id          Char     10          Loyalty Identification
+ 16  postcode            Char      8          Postcode
+ 17  title               Char      5          Title
+
+-------------------------------------------------------------------------------
+
+                                               Metadata of Created Table:
+                                                      Sample rows
+
+
+  Obs  Customer Identification  Family Name  Forename  Title  Gender  Date of Birth  Customer Contact Preference  Customer Interests
+-----  -----------------------  -----------  --------  -----  ------  -------------  ---------------------------  ------------------
+    1                      943  Mountford    Nico      Mr     M           18JAN1957  DNM
+    2                      981  Swinburn     Paris     Miss   F           10APR1956  Post                         F
+    3                      992  Frere        Allison   Mrs    F           13SEP1961  E-Mail                       F
+    4                     1020  Ghey         Rachel    Mrs    F           08OCT1945  E-Mail                       T
+    5                     1041  Courtier     Ian       Sir    M           15FEB1981  E-Mail
+    6                     1044  Hancock      Roderick  Mr.    M           07OCT1956  Post                         P
+    7                     1049  Braytham     Evelin    Mrs    F           10OCT1960  E-Mail                       T
+    8                     1050  Paget        Mckayla   Mrs    F           17APR1947  E-Mail                       E
+

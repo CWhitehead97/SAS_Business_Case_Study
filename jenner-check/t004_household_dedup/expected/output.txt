@@ -1,0 +1,13 @@
+                Household grouping and primary-householder flag (SAS_Business_Case_Study 2.1.2 / 2.1.3)
+
+
+  Obs  customer_id  family_name  postcode  Household ID  gender        dob  Primary Householder
+-----  -----------  -----------  --------  ------------  ------  ---------  -------------------
+    1          981  Swinburn     B29_6SE              1  F       10APR1956                 True
+    2          944  Mountford    CW9_6DS              2  F       22MAY1959                 True
+    3          943  Mountford    CW9_6DS              2  M       18JAN1957                False
+    4         1041  Courtier     LN5_0NG              3  M       15FEB1981                 True
+    5          992  Frere        OL6_0ZN              4  F       13SEP1961                 True
+    6         1020  Ghey         TR15_2DH             5  F       08OCT1945                 True
+    7         1021  Ghey         TR15_2DH             5  M       06JUN1943                False
+

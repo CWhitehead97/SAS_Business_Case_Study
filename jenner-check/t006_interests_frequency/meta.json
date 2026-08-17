@@ -1,0 +1,7 @@
+{
+  "bundle": "t006_interests_frequency",
+  "source_file": "SAS/Programs/3-AnalyticsAndReporting.sas",
+  "source_blob_sha": "37e5ea8c686deb953a5dbc4fd52e87e4a7c089f5",
+  "source_commit": "864f93aa06d420a6364b7dcc5bbdd428b79fe0d3",
+  "notes": "Sections 3.1.1 (PROC MEANS noprint sum of boolean interest columns) and 3.2.1 (PROC MEANS by gender + PROC TRANSPOSE + PROC SQL rank-split) copied unmodified, against a 4-activity slice of the repo's own interests dictionary and 7 mock rows with those booleans pre-derived. One correction: the source SQL keys off the PROC TRANSPOSE _label_ special variable, which SAS 9.4 only creates when a transposed variable has a genuine LABEL= (verified against SAS 9.4 docs) -- none of interests_freq_4's columns do, so real SAS 9.4 rejects that SQL identically. This bundle keys off _NAME_ (already renamed to Activity via the name=Activity option already present in the source) instead, the portable equivalent."
+}

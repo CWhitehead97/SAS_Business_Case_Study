@@ -1,0 +1,21 @@
+NOTE: Option OBS changed to 100.
+NOTE: PROC FCMP outlib=work.funcs.dates
+
+NOTE: Function dobage stored to work.funcs.dates.
+NOTE: PROC FCMP outlib=work.funcs.strings
+
+NOTE: Function greeting stored to work.funcs.strings.
+NOTE: Option CMPLIB changed to WORK.FUNCS.
+NOTE: DATA greetings_demo
+
+NOTE: Processing inline DATALINES (5 lines)
+
+NOTE: Read 5 rows from DATALINES.
+NOTE: Wrote greetings_demo (5 rows, 7 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: Option TITLE changed to Formal greetings and enrolment age (SAS_Business_Case_Study shared functions).
+NOTE: PROC PRINT data=greetings_demo
+
+NOTE: PROC PRINT completed: 5 observations printed, 5 variables
