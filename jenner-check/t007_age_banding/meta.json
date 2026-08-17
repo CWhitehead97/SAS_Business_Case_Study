@@ -1,0 +1,7 @@
+{
+  "bundle": "t007_age_banding",
+  "source_file": "SAS/Programs/2.3-DataManagement_Profiling.sas",
+  "source_blob_sha": "916d8ec5d377b06e690a9271d720d39a08df343e",
+  "source_commit": "864f93aa06d420a6364b7dcc5bbdd428b79fe0d3",
+  "notes": "Section 2.3.2.2's age-band PROC FORMAT and its PROC SQL INNER JOIN + GROUP BY/HAVING (finding primary householders with more than one booking) copied unmodified, using dobage() from SAS/Shared/createfunctions.sas, against mock households_detail/bookings tables with one household (Swinburn, customer_id 981) given two bookings. Adjustment: the source evaluates dobage() inside the same SELECT as count(household_id), which triggers PROC SQL's remerge two-pass processing; a genuine Jenner engine bug in that specific interaction (CMPLIB FCMP functions are NULL-folded during remerge) was found and filed separately (see the run's regression-test trail), so this bundle computes age in a preceding DATA step instead, a pattern careful SAS authors already reach for around remerge -- it produces the identical age values (56, 58) the source script's approach computes."
+}

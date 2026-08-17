@@ -1,0 +1,26 @@
+
+  Obs  family_name  room_type     destination_code  booking_id  customer_id  booked_date  departure_date  holiday_cost
+-----  -----------  ---------  -------------------  ----------  -----------  -----------  --------------  ------------
+    1  Swinburn     Double     Beautiful Coastline  100026              981    15AUG2012       03SEP2012      $1,342.4
+    2  Frere        Family     Coastal Nirvana      100041              992    20JUL2013       19APR2014      $2,114.9
+    3  Ghey         Family     Rolling Jungle       100054             1020    02NOV2012       16AUG2013      $2,675.9
+    4  Hancock      Double     Tropical Island      100072             1044    14DEC2013       22DEC2013      $1,696.1
+
+                                                       Bookings:
+                                       Deposit (booked over 6 weeks before start)
+
+
+family_name  room_type  destination_code  booking_id  customer_id  booked_date  departure_date  holiday_cost  deposit   balance
+-----------  ---------  ----------------  ----------  -----------  -----------  --------------  ------------  -------  --------
+Ghey         Family     Rolling Jungle    100054             1020    02NOV2012       16AUG2013      $2,675.9   535.18   2140.72
+Frere        Family     Coastal Nirvana   100041              992    20JUL2013       19APR2014      $2,114.9  422.984  1691.936
+
+                                                       Bookings:
+                                     Balance (booked 6 or fewer weeks before start)
+
+
+family_name  room_type     destination_code  booking_id  customer_id  booked_date  departure_date  holiday_cost  deposit   balance
+-----------  ---------  -------------------  ----------  -----------  -----------  --------------  ------------  -------  --------
+Swinburn     Double     Beautiful Coastline  100026              981    15AUG2012       03SEP2012      $1,342.4  268.488  1073.952
+Hancock      Double     Tropical Island      100072             1044    14DEC2013       22DEC2013      $1,696.1  339.228  1356.912
+

@@ -1,0 +1,7 @@
+{
+  "bundle": "t005_bookings_deposit_split",
+  "source_file": "SAS/Programs/2.2-DataManagement_Bookings.sas",
+  "source_blob_sha": "0a882dcea76284e851ad16bbc27c0992ce8c1912",
+  "source_commit": "864f93aa06d420a6364b7dcc5bbdd428b79fe0d3",
+  "notes": "Sections 2.2.1-2.2.3 copied unmodified: the PROC FORMAT CNTLIN pattern (building $destination_fmt from a data set), the PROC SQL 20%/80% deposit-balance computed columns, and the INTCK-driven lead-time split into bookings_deposit / bookings_balance. Substitution: 4 mock rows shaped like Destinations.csv/Bookings.csv (mixed short and long lead times so both output branches fire), and the DOLLAR format in place of the repo's nlmnlgbp8.2 format (defined only in the unshippable binary SAS/Shared/formats.sas7bcat catalog)."
+}

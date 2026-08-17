@@ -1,0 +1,23 @@
+
+               The FCMP Procedure
+
+  Output Library: work.funcs.dates
+  User-defined Function: dobage
+
+
+               The FCMP Procedure
+
+  Output Library: work.funcs.strings
+  User-defined Function: greeting
+
+                     Formal greetings and enrolment age (SAS_Business_Case_Study shared functions)
+
+
+  Obs  title  forename  family_name                   formal_greeting  age_at_enrolment
+-----  -----  --------  -----------  --------------------------------  ----------------
+    1  Mr     Nico      Mountford    Dear Mr N Mountford                             45
+    2  Miss   Paris     Swinburn     Dear Miss P Swinburn                            43
+    3  Mrs    Allison   Frere        Dear Mrs A Frere                                43
+    4  Mrs    Rachel    Ghey         Dear Mrs R Ghey                                 44
+    5  Sir    Ian       Courtier     Dear Sir I Courtier                             39
+

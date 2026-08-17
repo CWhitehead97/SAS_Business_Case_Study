@@ -1,0 +1,43 @@
+NOTE: Option OBS changed to 100.
+NOTE: PROC FORMAT library=WORK
+
+NOTE: FORMAT bool defined (3 ranges).
+NOTE: DATA households_detail
+
+NOTE: Processing inline DATALINES (7 lines)
+
+NOTE: Read 7 rows from DATALINES.
+NOTE: Wrote households_detail (7 rows, 6 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SORT data=households_detail
+
+NOTE: Read 7 rows from households_detail.
+NOTE: Wrote households_primary (7 rows, 6 columns).
+NOTE: PROC SORT statement used.
+NOTE: DATA households_detail
+
+
+NOTE: Read 7 rows from households_primary.
+NOTE: Wrote households_detail (7 rows, 7 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SORT data=households_detail
+
+NOTE: Read 7 rows from households_detail.
+NOTE: Wrote households_primary (7 rows, 7 columns).
+NOTE: PROC SORT statement used.
+NOTE: DATA households_detail
+
+
+NOTE: Read 7 rows from households_primary.
+NOTE: Wrote households_detail (7 rows, 8 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: Option TITLE changed to Household grouping and primary-householder flag (SAS_Business_Case_Study 2.1.2 / 2.1.3).
+NOTE: PROC PRINT data=households_detail
+
+NOTE: PROC PRINT completed: 7 observations printed, 7 variables

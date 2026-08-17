@@ -1,0 +1,38 @@
+NOTE: Option OBS changed to 100.
+NOTE: DATA households_detail
+
+NOTE: Processing inline DATALINES (7 lines)
+
+NOTE: Read 7 rows from DATALINES.
+NOTE: Wrote households_detail (7 rows, 6 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC MEANS
+NOTE: Output dataset interests_freq_1 has 1 observations and 4 variables.
+NOTE: PROC MEANS statement used.
+NOTE: Option TITLE changed to Frequency Analysis of Interests:.
+NOTE: Option TITLE2 changed to ungrouped.
+NOTE: PROC PRINT data=interests_freq_1
+
+NOTE: PROC PRINT completed: 1 observations printed, 4 variables
+NOTE: PROC MEANS
+NOTE: Output dataset interests_freq_4 has 2 observations and 5 variables.
+NOTE: PROC MEANS statement used.
+NOTE: PROC TRANSPOSE data=interests_freq_4
+
+NOTE: Created 4 rows.
+NOTE: Output written to /tmp/work/r_84094b74a26147da8516af3a756a95cf/work/60bedeba-d875-4926-bb3f-696e4d1c7c9a/transposed_interests_gender.avro.
+NOTE: PROC SQL 
+
+NOTE: Table interests_freq_female created.
+NOTE: Table interests_freq_male created.
+NOTE: PROC SQL statement used.
+NOTE: Option TITLE2 changed to by gender (female, ranked).
+NOTE: PROC PRINT data=interests_freq_female
+
+NOTE: PROC PRINT completed: 4 observations printed, 2 variables
+NOTE: Option TITLE2 changed to by gender (male, ranked).
+NOTE: PROC PRINT data=interests_freq_male
+
+NOTE: PROC PRINT completed: 4 observations printed, 2 variables

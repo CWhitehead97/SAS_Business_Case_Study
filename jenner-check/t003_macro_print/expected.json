@@ -1,0 +1,14 @@
+{
+  "_captured_at": "2026-08-17T08:10:00Z",
+  "_captured_run_id": "r_debf385bafd541469b43c79a7af739d3",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote work.bookings_deposit (4 rows, 7 columns).",
+    "NOTE: PROC PRINT completed: 4 observations printed, 7 variables",
+    "NOTE: PROC PRINT completed: 4 observations printed, 5 variables",
+    "ERROR: Noobs parameter must be true or false if included"
+  ],
+  "log_does_not_contain": ["[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

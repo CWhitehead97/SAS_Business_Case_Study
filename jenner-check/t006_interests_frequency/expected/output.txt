@@ -1,0 +1,33 @@
+                                            Frequency Analysis of Interests:
+                                                       ungrouped
+
+
+Mountaineering  Water_Sports  Sightseeing   Cycling
+--------------  ------------  -----------  --------
+             3             3            3         2
+
+                                            Frequency Analysis of Interests:
+                                                       ungrouped
+
+                                            Frequency Analysis of Interests:
+                                               by gender (female, ranked)
+
+
+      activity  freq
+--------------  ----
+Mountaineering     2
+Water_Sports       2
+Sightseeing        2
+Cycling            1
+
+                                            Frequency Analysis of Interests:
+                                                by gender (male, ranked)
+
+
+      activity  freq
+--------------  ----
+Mountaineering     1
+Water_Sports       1
+Sightseeing        1
+Cycling            1
+

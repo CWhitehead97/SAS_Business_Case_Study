@@ -1,0 +1,14 @@
+{
+  "_captured_at": "2026-08-17T08:15:00Z",
+  "_captured_run_id": "r_ccd71ee2522c4c4484d236a6ae2f1acb",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: FORMAT bool defined (3 ranges).",
+    "NOTE: Wrote households_detail (7 rows, 6 columns).",
+    "NOTE: PROC SORT statement used.",
+    "NOTE: PROC PRINT completed: 7 observations printed, 7 variables"
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_import_households",
+  "source_file": "SAS/Programs/1-ImportingInputData.sas",
+  "source_blob_sha": "07d943035fbb6a9fffc18722853ff7a8d9aa4b8a",
+  "source_commit": "864f93aa06d420a6364b7dcc5bbdd428b79fe0d3",
+  "notes": "The raw.households DATA step (length/infile/input/format/label all unmodified) with 8 real rows from SAS/Data/Inputs/Households.csv inlined via DATALINES in place of the LIBNAME-based INFILE, and the ODS PDF contents report swapped for PROC CONTENTS + PROC PRINT to produce a listing."
+}

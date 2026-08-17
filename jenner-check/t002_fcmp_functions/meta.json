@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_fcmp_functions",
+  "source_file": "SAS/Shared/createfunctions.sas",
+  "source_blob_sha": "7b95e22880be51c2bb48747208d48a7b93c3982f",
+  "source_commit": "864f93aa06d420a6364b7dcc5bbdd428b79fe0d3",
+  "notes": "The repo's two PROC FCMP user functions (dobage, greeting) compiled unmodified, plus a caller DATA step exercising both against 5 rows shaped like SAS/Data/Inputs/Households.csv, mirroring how 2.1-DataManagement_Households.sas calls greeting() and 2.3-DataManagement_Profiling.sas calls dobage(). Substitution: outlib/cmplib point at work.funcs instead of the repo's permanent shared.funcs library."
+}
